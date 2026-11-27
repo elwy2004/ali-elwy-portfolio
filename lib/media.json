@@ -1,0 +1,1978 @@
+{
+"aiv/car-r1_cover": [
+1080,
+1350
+],
+"aiv/car-r2_luxor": [
+1080,
+1350
+],
+"aiv/car-r3_nilo": [
+1080,
+1350
+],
+"aiv/car-r4_assuan": [
+1080,
+1350
+],
+"aiv/car-r5_cairo": [
+1080,
+1350
+],
+"aiv/car-r6_silvia": [
+1080,
+1350
+],
+"aiv/f01-hero": [
+1080,
+1350
+],
+"aiv/f02-piramidi": [
+1080,
+1350
+],
+"aiv/f03-luxor": [
+1080,
+1350
+],
+"aiv/f04-assuan": [
+1080,
+1350
+],
+"aiv/f05-nilo": [
+1080,
+1350
+],
+"aiv/f06-incontri": [
+1080,
+1350
+],
+"aiv/f07-sapori": [
+1080,
+1350
+],
+"aiv/f08-cairo": [
+1080,
+1350
+],
+"aiv/f09-primo-viaggio": [
+1080,
+1350
+],
+"aiv/f10-scegli": [
+1080,
+1350
+],
+"aiv/f11-ricordi": [
+1080,
+1350
+],
+"aiv/f13-partenza-marzo": [
+1080,
+1350
+],
+"aiv/f14-chi-sono": [
+1080,
+1350
+],
+"aiv/parole-01_il_richiamo": [
+1080,
+1350
+],
+"aiv/parole-02_i_templi": [
+1080,
+1350
+],
+"aiv/parole-03_un_eco_antico": [
+1080,
+1350
+],
+"aiv/parole-04_navigazione_sul_nilo": [
+1080,
+1350
+],
+"aiv/parole-05_le_soglie": [
+1080,
+1350
+],
+"aiv/parole-06_la_visione": [
+1080,
+1350
+],
+"aiv/parole-07_viaggio_dell_anima": [
+1080,
+1350
+],
+"aiv/reel-15": [
+720,
+1280
+],
+"aiv/reel-30": [
+720,
+1280
+],
+"aiv/s01-si-vive": [
+1012,
+1800
+],
+"aiv/s03-sondaggio": [
+1012,
+1800
+],
+"aiv/s05-koshari": [
+1012,
+1800
+],
+"aiv/s07-partenza-marzo": [
+1012,
+1800
+],
+"av/classic-916": [
+720,
+1280
+],
+"av/classic-loop": [
+720,
+1280
+],
+"av/classical-169": [
+1600,
+900
+],
+"av/classical-es-169": [
+1280,
+720
+],
+"av/classical-loop": [
+1600,
+900
+],
+"av/feed-01_highlife": [
+1080,
+1350
+],
+"av/feed-02_abusimbel": [
+1080,
+1350
+],
+"av/feed-03_aswan": [
+1080,
+1350
+],
+"av/feed-04_luxor": [
+1080,
+1350
+],
+"av/feed-05_honeymoon": [
+1080,
+1350
+],
+"av/feed-06_petra": [
+1080,
+1350
+],
+"av/feed-07_wadirum": [
+1080,
+1350
+],
+"av/feed-08_monastery": [
+1080,
+1350
+],
+"av/feed-09_dubai": [
+1080,
+1350
+],
+"av/feed-10_skyline": [
+1080,
+1350
+],
+"av/feed-11_abudhabi": [
+1080,
+1350
+],
+"av/feed-12_three": [
+1080,
+1350
+],
+"av/feed-13_curated": [
+1080,
+1350
+],
+"av/logo": [
+150,
+150
+],
+"av/mystery-916": [
+720,
+1280
+],
+"av/pack-11": [
+1080,
+1080
+],
+"av/pack-45": [
+1024,
+1280
+],
+"av/pack-916": [
+720,
+1280
+],
+"av/pack-poster": [
+1200,
+630
+],
+"av/reel-7-days": [
+1024,
+1280
+],
+"av/reel-giza": [
+1024,
+1280
+],
+"av/reel-nile": [
+1024,
+1280
+],
+"av/reel-temples": [
+1024,
+1280
+],
+"av/story-01_highlife": [
+1012,
+1800
+],
+"av/story-02_abusimbel": [
+1012,
+1800
+],
+"av/story-03_aswan": [
+1012,
+1800
+],
+"av/story-04_luxor": [
+1012,
+1800
+],
+"av/story-05_honeymoon": [
+1012,
+1800
+],
+"av/story-06_petra": [
+1012,
+1800
+],
+"av/story-07_wadirum": [
+1012,
+1800
+],
+"av/story-08_monastery": [
+1012,
+1800
+],
+"av/story-09_dubai": [
+1012,
+1800
+],
+"av/story-10_skyline": [
+1012,
+1800
+],
+"av/story-11_abudhabi": [
+1012,
+1800
+],
+"av/story-12_three": [
+1012,
+1800
+],
+"av/story-13_curated": [
+1012,
+1800
+],
+"av2/a1": [
+1080,
+1350
+],
+"av2/a3": [
+1080,
+1350
+],
+"av2/b1": [
+1080,
+1350
+],
+"av2/c2": [
+1080,
+1350
+],
+"av2/e1": [
+1080,
+1350
+],
+"av2/g01": [
+1080,
+1350
+],
+"av2/g05": [
+1080,
+1350
+],
+"av2/g08": [
+1080,
+1350
+],
+"av2/h01": [
+1080,
+1350
+],
+"av2/h04": [
+1080,
+1350
+],
+"av2/h06": [
+1080,
+1350
+],
+"av2/h10": [
+1080,
+1350
+],
+"av2/k1": [
+1080,
+1350
+],
+"av2/k2": [
+1080,
+1350
+],
+"av2/k3": [
+1080,
+1350
+],
+"av2/k4": [
+1080,
+1350
+],
+"av2/k5": [
+1080,
+1350
+],
+"av2/k6": [
+1080,
+1350
+],
+"av2/p01": [
+1080,
+1350
+],
+"av2/p02": [
+1080,
+1350
+],
+"av2/p03": [
+1080,
+1350
+],
+"av2/p04": [
+1080,
+1350
+],
+"av2/p05": [
+1080,
+1350
+],
+"av2/p07": [
+1080,
+1350
+],
+"av2/p09": [
+1080,
+1350
+],
+"av2/p10": [
+1080,
+1350
+],
+"av2/s1": [
+1080,
+1350
+],
+"av2/s2": [
+1080,
+1350
+],
+"av2/v3": [
+720,
+1280
+],
+"av2/v4": [
+720,
+1280
+],
+"cli/feed-01_welcome": [
+1080,
+1350
+],
+"cli/feed-02_what_is_a_dahabiya": [
+1080,
+1350
+],
+"cli/feed-03_route": [
+1080,
+1350
+],
+"cli/feed-04_rates": [
+1080,
+1350
+],
+"cli/feed-05_crew": [
+1080,
+1350
+],
+"cli/feed-06_private_charter": [
+1080,
+1350
+],
+"cli/feed-07_cabins": [
+1080,
+1350
+],
+"cli/feed-08_golden_hour": [
+1080,
+1350
+],
+"cli/feed-09_moorings": [
+1080,
+1350
+],
+"cli/feed-10_sundeck": [
+1080,
+1350
+],
+"cli/feed-11_review_thomas": [
+1080,
+1350
+],
+"cli/feed-12_review_roger": [
+1080,
+1350
+],
+"cli/fleet-01": [
+1080,
+1350
+],
+"cli/fleet-02": [
+1080,
+1350
+],
+"cli/fleet-03": [
+1080,
+1350
+],
+"cli/fleet-04": [
+1080,
+1350
+],
+"cli/fleet-05": [
+1080,
+1350
+],
+"cli/fleet-06": [
+1080,
+1350
+],
+"cli/fleet-composite": [
+1800,
+1013
+],
+"cli/reel-day": [
+720,
+1280
+],
+"cli/reel-fleet": [
+720,
+1280
+],
+"dhb/aerial-shot1-bow-pushin": [
+1280,
+720
+],
+"dhb/aerial-shot2-broadside-glide": [
+1280,
+720
+],
+"dhb/aerial-shot3-sundeck-cranedown": [
+1280,
+720
+],
+"dhb/aerial-shot4-orbit": [
+1280,
+720
+],
+"dhb/az-canopy-sunset": [
+1800,
+1201
+],
+"dhb/az-car-aerial-sail": [
+1800,
+1013
+],
+"dhb/az-car-aerial-sundeck": [
+1800,
+1013
+],
+"dhb/az-car-cabin-double": [
+1800,
+1201
+],
+"dhb/az-car-deck-sunset": [
+1800,
+1201
+],
+"dhb/az-car-dining": [
+1800,
+1201
+],
+"dhb/az-deck-detail": [
+640,
+427
+],
+"dhb/az-exterior-golden": [
+1800,
+1201
+],
+"dhb/az-gastro-plate": [
+1800,
+1200
+],
+"dhb/az-gastro-table": [
+1800,
+1121
+],
+"dhb/az-hero-sail-dusk": [
+1800,
+1201
+],
+"dhb/az-hero-twilight-lit": [
+1800,
+1201
+],
+"dhb/az-loungers-sunset": [
+640,
+427
+],
+"dhb/az-sail-deck-sunset": [
+640,
+427
+],
+"dhb/az-sailing-day": [
+1800,
+1201
+],
+"dhb/az-salon": [
+640,
+427
+],
+"dhb/cl-dahabiya-sunset": [
+1600,
+1000
+],
+"dhb/cl-experiences-sunset": [
+1800,
+1200
+],
+"dhb/cl-fleet-princess": [
+1400,
+1050
+],
+"dhb/cl-fleet-queen-sunset": [
+1440,
+1800
+],
+"dhb/cl-fleet-royal": [
+1400,
+1050
+],
+"dhb/cleopatra-promo": [
+1280,
+720
+],
+"dhb/film-169": [
+1600,
+900
+],
+"dhb/film-45": [
+1024,
+1280
+],
+"dhb/film-916": [
+720,
+1280
+],
+"dhb/film-loop": [
+1600,
+900
+],
+"dhb/key-couple": [
+1800,
+1018
+],
+"dhb/key-k01_river": [
+1800,
+1018
+],
+"dhb/key-k03_arrival": [
+1800,
+1018
+],
+"dhb/key-k03b_arrival_a": [
+1800,
+1018
+],
+"dhb/key-k03b_arrival_b": [
+1800,
+1018
+],
+"dhb/key-k03c_bow_a": [
+1800,
+1018
+],
+"dhb/key-k03c_bow_b": [
+1800,
+1018
+],
+"dhb/key-k04_curtain": [
+1800,
+1018
+],
+"dhb/key-k04_hand": [
+1800,
+1018
+],
+"dhb/key-k04_rope": [
+1800,
+1018
+],
+"dhb/key-k04_tea": [
+1800,
+1018
+],
+"dhb/key-k05_deck": [
+1800,
+1018
+],
+"dhb/key-k07_temple": [
+1800,
+1018
+],
+"dhb/key-k08_sandbank": [
+1800,
+1018
+],
+"dhb/key-k09_dinner": [
+1800,
+1018
+],
+"dhb/key-k10_sunset": [
+1800,
+1018
+],
+"dhb/key-k_cabin_couple": [
+1800,
+1018
+],
+"dhb/shot1-sunset-pushin": [
+1280,
+720
+],
+"dhb/shot3-lattice-cranedown": [
+1280,
+720
+],
+"egypt/ad-01": [
+1400,
+1800
+],
+"egypt/ad-02": [
+1400,
+1800
+],
+"egypt/ad-04": [
+1400,
+1800
+],
+"egypt/ad-07": [
+1400,
+1800
+],
+"egypt/ad-16": [
+1400,
+1800
+],
+"egypt/cairo-street": [
+800,
+500
+],
+"egypt/discover-ad": [
+816,
+816
+],
+"egypt/egypt-ig": [
+1080,
+1350
+],
+"egypt/egypt-logo-ad": [
+816,
+816
+],
+"egypt/eu-w1_felucca_pt": [
+1080,
+1350
+],
+"egypt/eu-w2_felucca_es": [
+1080,
+1350
+],
+"egypt/eu-w3_giza_pt": [
+1080,
+1350
+],
+"egypt/eu-w4_giza_es": [
+1080,
+1350
+],
+"egypt/eu-w5_dahabiya_pt": [
+1080,
+1350
+],
+"egypt/eu-w6_karnak_pt": [
+1080,
+1350
+],
+"egypt/gem-1": [
+1170,
+639
+],
+"egypt/gem-2": [
+1086,
+1448
+],
+"egypt/gem-3": [
+900,
+1600
+],
+"egypt/luxor-night": [
+1086,
+1448
+],
+"egypt/petra": [
+736,
+1104
+],
+"egypt/poster-1": [
+1450,
+1800
+],
+"egypt/poster-2": [
+1450,
+1800
+],
+"egypt/poster-3": [
+1450,
+1800
+],
+"egypt/reel01": [
+994,
+1280
+],
+"egypt/reel02": [
+994,
+1280
+],
+"egypt/reel04": [
+994,
+1280
+],
+"egypt/reel07": [
+994,
+1280
+],
+"egypt/reel16": [
+994,
+1280
+],
+"mk/novera-c-brand-scale": [
+1254,
+1254
+],
+"mk/novera-c-brand-trust": [
+1254,
+1254
+],
+"mk/novera-c-phone": [
+1254,
+1254
+],
+"mk/novera-c-problem": [
+1254,
+1254
+],
+"mk/novera-c-readytoscale": [
+1254,
+1254
+],
+"mk/novera-c-stucktoscale": [
+1254,
+1254
+],
+"mk/novera-c-what-we-do": [
+1254,
+1254
+],
+"mk/novera-chatgpt-website": [
+1254,
+1254
+],
+"mk/novera-g-brand-scale": [
+1376,
+768
+],
+"mk/novera-g-problem": [
+1800,
+1005
+],
+"mk/novera-gemini-brand-trust": [
+1264,
+842
+],
+"mk/novera-gemini-website": [
+1264,
+842
+],
+"mk/novera-logo": [
+1536,
+1024
+],
+"mk/rma-1": [
+1800,
+1786
+],
+"mk/rma-2": [
+1800,
+1786
+],
+"mk/rma-3": [
+1800,
+1786
+],
+"mk/rma-4": [
+1800,
+1786
+],
+"mk/rma-5": [
+1800,
+1786
+],
+"mk/rma-eid": [
+1800,
+1786
+],
+"nh/ai-design-build": [
+1376,
+768
+],
+"nh/ai-furniture": [
+1376,
+768
+],
+"nh/ai-kitchenware": [
+1376,
+768
+],
+"nh/build-1": [
+1012,
+1800
+],
+"nh/build-2": [
+1012,
+1800
+],
+"nh/build-3": [
+1012,
+1800
+],
+"nh/build-4": [
+1012,
+1800
+],
+"nh/build-5": [
+1012,
+1800
+],
+"nh/build-6": [
+1012,
+1800
+],
+"nh/interior-slats": [
+720,
+1280
+],
+"nh/interior-window": [
+720,
+1280
+],
+"nh/kitchenware": [
+1800,
+1800
+],
+"nh/living-1": [
+928,
+1152
+],
+"nh/living-2": [
+928,
+1152
+],
+"nh/living-3": [
+928,
+1152
+],
+"nh/logo": [
+2000,
+2000
+],
+"nh/pergola-film": [
+720,
+1280
+],
+"nh/pergola-loop": [
+720,
+1280
+],
+"nh/pergola-render": [
+1600,
+1200
+],
+"nh/work-104": [
+1280,
+960
+],
+"nh/work-118": [
+1280,
+960
+],
+"nh/work-12": [
+597,
+1280
+],
+"nh/work-130": [
+960,
+1280
+],
+"nh/work-147": [
+960,
+1280
+],
+"nh/work-200": [
+1280,
+960
+],
+"nh/work-25": [
+1280,
+960
+],
+"nh/work-260": [
+960,
+1280
+],
+"nh/work-3": [
+1280,
+960
+],
+"nh/work-58": [
+960,
+1280
+],
+"nh/work-77": [
+960,
+1280
+],
+"nh/work-96": [
+1280,
+960
+],
+"prod/book-hero": [
+2400,
+1350
+],
+"prod/cover": [
+2400,
+1350
+],
+"prod/ebook-cover": [
+1125,
+1800
+],
+"prod/ig-r1": [
+720,
+1280
+],
+"prod/ig-r4": [
+720,
+1280
+],
+"prod/ig-r9": [
+720,
+1280
+],
+"te/booth-preview": [
+1794,
+1040
+],
+"te/combo-01_three": [
+1080,
+1350
+],
+"te/dubai-01_burj": [
+1080,
+1350
+],
+"te/dubai-02_skyline": [
+1080,
+1350
+],
+"te/dubai-03_palm": [
+1080,
+1350
+],
+"te/dubai-04_mosque": [
+1080,
+1350
+],
+"te/dubai-05_offer": [
+1080,
+1350
+],
+"te/dubai-06_trust": [
+1080,
+1350
+],
+"te/egypt-01_giza": [
+1080,
+1350
+],
+"te/egypt-02_felucca": [
+1080,
+1350
+],
+"te/egypt-03_abusimbel": [
+1080,
+1350
+],
+"te/egypt-04_camels": [
+1080,
+1350
+],
+"te/egypt-05_philae": [
+1080,
+1350
+],
+"te/egypt-06_karnak": [
+1080,
+1350
+],
+"te/egypt-07_redsea": [
+1080,
+1350
+],
+"te/egypt-08_cairo": [
+1080,
+1350
+],
+"te/egypt-09_offer": [
+1080,
+1350
+],
+"te/egypt-10_trust": [
+1080,
+1350
+],
+"te/fourworlds-11": [
+1080,
+1080
+],
+"te/fourworlds-45": [
+1024,
+1280
+],
+"te/fourworlds-916": [
+720,
+1280
+],
+"te/fourworlds-cover": [
+1080,
+1350
+],
+"te/jordan-01_petra": [
+1080,
+1350
+],
+"te/jordan-02_monastery": [
+1080,
+1350
+],
+"te/jordan-03_wadirum": [
+1080,
+1350
+],
+"te/jordan-04_offer": [
+1080,
+1350
+],
+"te/jordan-05_trust": [
+1080,
+1350
+],
+"te/key3-couple": [
+1018,
+1800
+],
+"te/key3-d_burj": [
+1018,
+1800
+],
+"te/key3-d_dining": [
+1018,
+1800
+],
+"te/key3-d_marina": [
+1018,
+1800
+],
+"te/key3-d_pool": [
+1018,
+1800
+],
+"te/key3-d_safari": [
+1018,
+1800
+],
+"te/key3-e_luxor": [
+1018,
+1800
+],
+"te/key3-e_market": [
+1018,
+1800
+],
+"te/key3-e_nile": [
+1018,
+1800
+],
+"te/key3-e_pyramids": [
+1018,
+1800
+],
+"te/key3-e_redsea": [
+1018,
+1800
+],
+"te/key3-e_sphinx": [
+1018,
+1800
+],
+"te/key3-h_dubai": [
+1018,
+1800
+],
+"te/key3-h_karnak": [
+1018,
+1800
+],
+"te/key3-h_petra": [
+1018,
+1800
+],
+"te/key3-j_camp": [
+1018,
+1800
+],
+"te/key3-j_deadsea": [
+1018,
+1800
+],
+"te/key3-j_siq": [
+1018,
+1800
+],
+"te/key3-j_wadirum": [
+1018,
+1800
+],
+"te/key4-k0": [
+1018,
+1800
+],
+"te/key4-k1": [
+1018,
+1800
+],
+"te/key4-k2": [
+1018,
+1800
+],
+"te/key4-k3": [
+1018,
+1800
+],
+"te/key4-k4": [
+1018,
+1800
+],
+"te/logo": [
+1662,
+546
+],
+"te/onejourney-11": [
+1080,
+1080
+],
+"te/onejourney-45": [
+1024,
+1280
+],
+"te/onejourney-916": [
+720,
+1280
+],
+"te/onejourney-cover": [
+1080,
+1350
+],
+"te/panel-a": [
+1067,
+1800
+],
+"te/panel-b": [
+1067,
+1800
+],
+"te/panel-c": [
+1067,
+1800
+],
+"te/print-a": [
+738,
+1800
+],
+"te/print-b": [
+738,
+1800
+],
+"te/print-c": [
+738,
+1800
+],
+"te/promo-169": [
+1280,
+720
+],
+"te/reel-branded": [
+994,
+1280
+],
+"te/story-01_giza": [
+1012,
+1800
+],
+"te/story-02_felucca": [
+1012,
+1800
+],
+"te/story-03_abusimbel": [
+1012,
+1800
+],
+"te/story-04_camels": [
+1012,
+1800
+],
+"te/story-05_philae": [
+1012,
+1800
+],
+"te/story-06_karnak": [
+1012,
+1800
+],
+"te/story-07_redsea": [
+1012,
+1800
+],
+"te/story-08_cairo": [
+1012,
+1800
+],
+"te/story-09_offer": [
+1012,
+1800
+],
+"te/story-10_trust": [
+1012,
+1800
+],
+"te/threedest-11": [
+1080,
+1080
+],
+"te/threedest-45": [
+1024,
+1280
+],
+"te/threedest-916": [
+720,
+1280
+],
+"te/threedest-cover": [
+1080,
+1350
+],
+"te/turkey-01_balloons": [
+1080,
+1350
+],
+"te/turkey-02_bluemosque": [
+1080,
+1350
+],
+"te/turkey-03_hagia": [
+1080,
+1350
+],
+"te/turkey-04_pamukkale": [
+1080,
+1350
+],
+"te/turkey-05_bosphorus": [
+1080,
+1350
+],
+"te/turkey-06_ephesus": [
+1080,
+1350
+],
+"te/turkey-07_bazaar": [
+1080,
+1350
+],
+"te/turkey-08_galata": [
+1080,
+1350
+],
+"te/turkey-09_trust": [
+1080,
+1350
+],
+"te/turnkey-a": [
+751,
+1800
+],
+"te/turnkey-b": [
+751,
+1800
+],
+"te/turnkey-c": [
+751,
+1800
+],
+"tef/eic-169": [
+1280,
+720
+],
+"tef/eic-916": [
+720,
+1280
+],
+"tef/eic-loop": [
+1600,
+900
+],
+"tef/wiw-169": [
+1280,
+720
+],
+"tef/wiw-916": [
+720,
+1280
+],
+"tef/wiw-loop": [
+1600,
+900
+],
+"trade/flyer": [
+1272,
+1800
+],
+"trade/itb-front": [
+1272,
+1800
+],
+"trade/rimini-169": [
+1280,
+720
+],
+"trade/rimini-916": [
+720,
+1280
+],
+"trade/rimini-bringing-egypt-to-rimini": [
+1080,
+1350
+],
+"trade/rimini-conversations": [
+1080,
+1350
+],
+"trade/rimini-cover": [
+1080,
+1350
+],
+"trade/rimini-egypt-pavilion": [
+1080,
+1350
+],
+"trade/rimini-our-stand": [
+1080,
+1350
+],
+"trade/rimini-were-at-ttg": [
+1012,
+1800
+],
+"trade/turnkey3": [
+1929,
+1192
+],
+"um2/ad1-1x1": [
+1080,
+1080
+],
+"um2/ad1-4x5": [
+1080,
+1350
+],
+"um2/ad1-9x16": [
+1012,
+1800
+],
+"um2/ad2-1x1": [
+1080,
+1080
+],
+"um2/ad2-4x5": [
+1080,
+1350
+],
+"um2/ad2-9x16": [
+1012,
+1800
+],
+"um2/novdec-info-feed": [
+1080,
+1350
+],
+"um2/novdec-price-feed": [
+1080,
+1350
+],
+"um2/ramadan-offer-story": [
+1012,
+1800
+],
+"um2/ramadan-price-feed": [
+1080,
+1350
+],
+"um2/shaaban-info-feed": [
+1080,
+1350
+],
+"umrah/c02a-feed": [
+720,
+900
+],
+"umrah/c02a-square": [
+900,
+900
+],
+"umrah/c02a-story": [
+506,
+900
+],
+"umrah/c02b-feed": [
+720,
+900
+],
+"umrah/c02b-square": [
+900,
+900
+],
+"umrah/c02b-story": [
+506,
+900
+],
+"umrah/c02c-feed": [
+720,
+900
+],
+"umrah/c02c-square": [
+900,
+900
+],
+"umrah/c02c-story": [
+506,
+900
+],
+"umrah/c06a-feed": [
+720,
+900
+],
+"umrah/c06a-square": [
+900,
+900
+],
+"umrah/c06a-story": [
+506,
+900
+],
+"umrah/c06b-feed": [
+720,
+900
+],
+"umrah/c06b-square": [
+900,
+900
+],
+"umrah/c06b-story": [
+506,
+900
+],
+"umrah/c06c-feed": [
+720,
+900
+],
+"umrah/c06c-square": [
+900,
+900
+],
+"umrah/c06c-story": [
+506,
+900
+],
+"umrah/c11a-feed": [
+720,
+900
+],
+"umrah/c11a-square": [
+900,
+900
+],
+"umrah/c11a-story": [
+506,
+900
+],
+"umrah/c11b-feed": [
+720,
+900
+],
+"umrah/c11b-square": [
+900,
+900
+],
+"umrah/c11b-story": [
+506,
+900
+],
+"umrah/c11c-feed": [
+720,
+900
+],
+"umrah/c11c-square": [
+900,
+900
+],
+"umrah/c11c-story": [
+506,
+900
+],
+"umrah/plate-dua": [
+1018,
+1800
+],
+"umrah/plate-family_airport": [
+1018,
+1800
+],
+"umrah/plate-hotel_window": [
+1018,
+1800
+],
+"umrah/plate-madinah_couple": [
+1018,
+1800
+],
+"umrah/plate-madinah_umbrellas": [
+1018,
+1800
+],
+"umrah/plate-tawaf": [
+1018,
+1800
+],
+"umrah/tel-01-11": [
+1080,
+1080
+],
+"umrah/tel-01-45": [
+1080,
+1350
+],
+"umrah/tel-01-916": [
+1012,
+1800
+],
+"umrah/tel-02-11": [
+1080,
+1080
+],
+"umrah/tel-02-45": [
+1080,
+1350
+],
+"umrah/tel-02-916": [
+1012,
+1800
+],
+"umrah/tel-03-11": [
+1080,
+1080
+],
+"umrah/tel-03-45": [
+1080,
+1350
+],
+"umrah/tel-03-916": [
+1012,
+1800
+],
+"umrah/tel-04-11": [
+1080,
+1080
+],
+"umrah/tel-04-45": [
+1080,
+1350
+],
+"umrah/tel-04-916": [
+1012,
+1800
+],
+"umrah/tel-05-11": [
+1080,
+1080
+],
+"umrah/tel-05-45": [
+1080,
+1350
+],
+"umrah/tel-05-916": [
+1012,
+1800
+],
+"web/altavida-d": [
+1440,
+900
+],
+"web/altavida-full": [
+1000,
+5595
+],
+"web/altavida-m": [
+585,
+1266
+],
+"web/altavida-tour10-d": [
+1440,
+900
+],
+"web/altavida-tour10-full": [
+1000,
+2679
+],
+"web/altavida-tour10-m": [
+585,
+1266
+],
+"web/altavida-tour7-d": [
+1440,
+900
+],
+"web/altavida-tour7-full": [
+1000,
+2417
+],
+"web/altavida-tour7-m": [
+585,
+1266
+],
+"web/azhar-d": [
+1440,
+900
+],
+"web/azhar-full": [
+1000,
+6250
+],
+"web/azhar-m": [
+585,
+1266
+],
+"web/bookingdemo-d": [
+1440,
+900
+],
+"web/bookingsites-d": [
+1440,
+900
+],
+"web/bookingsites-full": [
+1000,
+5021
+],
+"web/bookingsites-m": [
+585,
+1266
+],
+"web/csa-d": [
+1440,
+900
+],
+"web/csa-full": [
+1000,
+6250
+],
+"web/csa-m": [
+585,
+1266
+],
+"web/dahabiyat-d": [
+1440,
+900
+],
+"web/dahabiyat-full": [
+1000,
+6250
+],
+"web/dahabiyat-m": [
+585,
+1266
+],
+"web/le-analytics": [
+1440,
+900
+],
+"web/le-automations": [
+1440,
+900
+],
+"web/le-campaigns": [
+1440,
+900
+],
+"web/le-crm": [
+1440,
+900
+],
+"web/le-insights": [
+1440,
+900
+],
+"web/le-landing": [
+1440,
+900
+],
+"web/le-pipeline": [
+1440,
+900
+],
+"web/lumi-d": [
+1440,
+900
+],
+"web/lumi-full": [
+1000,
+4863
+],
+"web/lumi-m": [
+585,
+1266
+],
+"web/nhaus-d": [
+1440,
+900
+],
+"web/nhaus-full": [
+1000,
+3540
+],
+"web/nhaus-m": [
+585,
+1266
+],
+"web/nileops-d": [
+1440,
+900
+],
+"web/nileops-full": [
+1000,
+625
+],
+"web/nileops-m": [
+585,
+1266
+],
+"web/ops-finance": [
+1440,
+900
+],
+"web/ops-operations": [
+1440,
+900
+],
+"web/ops-quotes-67": [
+1440,
+900
+],
+"web/ops-quotes": [
+1440,
+900
+],
+"web/ops-rates": [
+1440,
+900
+],
+"web/quotedemo-d": [
+1440,
+900
+],
+"web/quotedesk-d": [
+1440,
+900
+],
+"web/quotedesk-full": [
+1000,
+1072
+],
+"web/quotedesk-m": [
+585,
+1266
+],
+"web/realtors-d": [
+1440,
+900
+],
+"web/realtors-demo-d": [
+1440,
+900
+],
+"web/realtors-full": [
+1000,
+4003
+],
+"web/realtors-m": [
+585,
+1266
+],
+"web/restaurants-d": [
+1440,
+900
+],
+"web/restaurants-demo-d": [
+1440,
+900
+],
+"web/restaurants-full": [
+1000,
+3552
+],
+"web/restaurants-m": [
+585,
+1266
+],
+"web/sales-d": [
+1440,
+900
+],
+"web/sales-demo-d": [
+1440,
+900
+],
+"web/sales-full": [
+1000,
+4071
+],
+"web/sales-m": [
+585,
+1266
+],
+"web/syaha-d": [
+1440,
+900
+],
+"web/syaha-full": [
+1000,
+6250
+],
+"web/syaha-m": [
+585,
+1266
+],
+"web/te-italia-d": [
+1440,
+900
+],
+"web/te-italia-full": [
+1000,
+6250
+],
+"web/te-italia-m": [
+585,
+1266
+],
+"web/te-quote-d": [
+1440,
+900
+],
+"web/te-quote-full": [
+1000,
+625
+],
+"web/te-quote-m": [
+585,
+1266
+],
+"web/wasalny-d": [
+1440,
+900
+],
+"web/wasalny-full": [
+1000,
+640
+],
+"web/wasalny-m": [
+585,
+1266
+]
+}
